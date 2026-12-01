@@ -4,7 +4,7 @@ import UserShop from './components/UserShop';
 import AdminDashboard from './components/AdminDashboard';
 import logo from './assets/logo.png';
 
-const API_BASE = 'http://localhost:5001';
+const API_BASE = 'https://hk-stores.onrender.com';
 
 export default function App() {
   const [view, setView] = useState('user'); // 'user' or 'admin'

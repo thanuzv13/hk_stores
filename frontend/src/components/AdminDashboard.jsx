@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Plus, Edit, Trash2, Check, X, FileCheck, Package, ShoppingBag, Eye } from 'lucide-react';
 
-const API_BASE = 'http://localhost:5001';
+const API_BASE = 'https://hk-stores.onrender.com';
 
 export const categories = ['Dry Fruits', 'Cool Drinks', 'Snacks', 'Special Appadalu & Vadiyalu'];
 

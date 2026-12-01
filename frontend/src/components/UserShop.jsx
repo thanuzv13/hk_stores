@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { ShoppingCart, Search, Trash2, Plus, Minus, X, CheckCircle, Package } from 'lucide-react';
 
-const API_BASE = 'http://localhost:5001';
+const API_BASE = 'https://hk-stores.onrender.com';
 
 export default function UserShop({ products, refreshProducts }) {
   const [selectedCategory, setSelectedCategory] = useState('All');
