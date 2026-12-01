@@ -1,0 +1,48 @@
+[
+  {
+    "id": "p1",
+    "name": "Premium Almonds (Badam)",
+    "description": "High quality premium almonds, rich in nutrients and vitamins. Perfectly vacuum packed.",
+    "price": 450,
+    "category": "Dry Fruits",
+    "image": "uploads/product-1787738305629-796366275.jpeg",
+    "inStock": true,
+    "updatedAt": "2026-08-26T09:58:25.633Z"
+  },
+  {
+    "id": "p2",
+    "name": "Cashews (Kaju)",
+    "description": "Crispy and creamy handpicked whole cashew nuts. Great for snacking or sweets.",
+    "price": 500,
+    "category": "Dry Fruits",
+    "image": "uploads/sample_cashews.jpg",
+    "inStock": true
+  },
+  {
+    "id": "p3",
+    "name": "Cool Drinks Combo",
+    "description": "Refreshing pack of chilled beverages, perfect for hot summer days.",
+    "price": 120,
+    "category": "Cool Drinks",
+    "image": "uploads/sample_cooldrinks.jpg",
+    "inStock": true
+  },
+  {
+    "id": "p4",
+    "name": "Masala Potato Chips",
+    "description": "Spicy and crunchy snacks to enjoy with tea or cool drinks.",
+    "price": 40,
+    "category": "Snacks",
+    "image": "uploads/sample_snacks.jpg",
+    "inStock": true
+  },
+  {
+    "id": "p5",
+    "name": "Narasannapeta Special Vadiyalu",
+    "description": "Traditional sun-dried papads & vadiyalu made with quality ingredients. Sourced directly.",
+    "price": 80,
+    "category": "Special Appadalu & Vadiyalu",
+    "image": "uploads/sample_vadiyalu.jpg",
+    "inStock": true
+  }
+]

@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Custom utility styles if needed */
+body {
+  background-color: #f9fafb; /* light gray bg */
+  color: #1f2937; /* gray-800 */
+}
